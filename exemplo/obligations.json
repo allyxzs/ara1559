@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "name": "Business license renewal",
+      "category": "licenses",
+      "due_in_days": 18,
+      "done": false,
+      "critical": true
+    },
+    {
+      "name": "Monthly tax filing",
+      "category": "tax",
+      "due_in_days": 5,
+      "done": false,
+      "critical": true
+    },
+    {
+      "name": "Employee contracts archived",
+      "category": "labor",
+      "due_in_days": -20,
+      "done": true,
+      "critical": false
+    },
+    {
+      "name": "Fire safety certificate",
+      "category": "licenses",
+      "due_in_days": -6,
+      "done": false,
+      "critical": true
+    },
+    {
+      "name": "Supplier contract review",
+      "category": "contracts",
+      "due_in_days": 25,
+      "done": false,
+      "critical": false
+    },
+    {
+      "name": "Privacy notice published",
+      "category": "privacy",
+      "due_in_days": -45,
+      "done": true,
+      "critical": false
+    },
+    {
+      "name": "Insurance policy renewal",
+      "category": "contracts",
+      "due_in_days": 40,
+      "done": false,
+      "critical": false
+    },
+    {
+      "name": "Payroll charges paid",
+      "category": "labor",
+      "due_in_days": 9,
+      "done": true,
+      "critical": true
+    }
+  ]
+}
