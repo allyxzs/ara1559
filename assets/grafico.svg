@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442">
+<rect width="900" height="442" fill="#0a0e14"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f6fa">ARA 1559 — Small Business Legal Checklist</text>
+<text x="36" y="102" font-family="sans-serif" font-size="16" fill="#dbe7f0">Privacy notice published</text>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="102" font-family="sans-serif" font-size="15" fill="#a8b6c4">privacy · done</text>
+<text x="36" y="146" font-family="sans-serif" font-size="16" fill="#dbe7f0">Employee contracts archived</text>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="146" font-family="sans-serif" font-size="15" fill="#a8b6c4">labor · done</text>
+<text x="36" y="190" font-family="sans-serif" font-size="16" fill="#dbe7f0">Fire safety certificate</text>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="190" font-family="sans-serif" font-size="15" fill="#a8b6c4">licenses · 6d overdue · </text>
+<text x="36" y="234" font-family="sans-serif" font-size="16" fill="#dbe7f0">Monthly tax filing</text>
+<rect x="330" y="216" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="216" width="361" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="234" font-family="sans-serif" font-size="15" fill="#a8b6c4">tax · due in 5d · critic</text>
+<text x="36" y="278" font-family="sans-serif" font-size="16" fill="#dbe7f0">Payroll charges paid</text>
+<rect x="330" y="260" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="260" width="380" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="278" font-family="sans-serif" font-size="15" fill="#a8b6c4">labor · done</text>
+<text x="36" y="322" font-family="sans-serif" font-size="16" fill="#dbe7f0">Business license renewal</text>
+<rect x="330" y="304" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="304" width="312" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="322" font-family="sans-serif" font-size="15" fill="#a8b6c4">licenses · due in 18d · </text>
+<text x="36" y="366" font-family="sans-serif" font-size="16" fill="#dbe7f0">Supplier contract review</text>
+<rect x="330" y="348" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="348" width="285" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="366" font-family="sans-serif" font-size="15" fill="#a8b6c4">contracts · due in 25d</text>
+<text x="36" y="410" font-family="sans-serif" font-size="16" fill="#dbe7f0">Insurance policy renewal</text>
+<rect x="330" y="392" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="392" width="228" height="20" rx="10" fill="#fbbf24"/>
+<text x="725" y="410" font-family="sans-serif" font-size="15" fill="#a8b6c4">contracts · due in 40d</text>
+</svg>
